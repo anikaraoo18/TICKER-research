@@ -111,7 +111,8 @@ and `capstone/docs/ai-challenge-review.md`.
 For detailed support, see `capstone/docs/evidence-graph.md`,
 `capstone/docs/interface-audit.md`, `capstone/docs/failure-budget.md`,
 `capstone/docs/committee-gate-run.md`, the two state contracts in
-`capstone/data/`, and `capstone/docs/validation-and-ai-use.md`.
+`capstone/data/`, `capstone/docs/validation-and-ai-use.md`, and the successful
+fresh-clone verification at `capstone/docs/readme-cold-run.md`.
 
 Known limits remain Apple’s unreconciled FCFF/cash treatment and valuation-date
 mismatch, Meridian’s undefined 10% loss-rule definition, and the saved

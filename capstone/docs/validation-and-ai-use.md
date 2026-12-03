@@ -14,6 +14,11 @@ behavior, Apple-to-Meridian overlay mapping, the educational simulator, and
 the bounded AI output guard. The capstone does not authorize a trade, create a
 portfolio allocation, or alter either state contract.
 
+A successful README-only fresh-clone verification is recorded in
+`capstone/docs/readme-cold-run.md`. It used an isolated environment, confirmed
+the visible dashboard without the AI Challenger, and recorded 20 passing tests
+with `GENAI_API_KEY` and `GENAI_MODEL` unavailable.
+
 ## Locked changed-input evidence
 
 The qualifying pre-run prediction is

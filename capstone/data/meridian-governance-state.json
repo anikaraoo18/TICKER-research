@@ -1,0 +1,41 @@
+{
+  "system_name": "Apple-to-Meridian Committee Gate",
+  "decision_status": "DO_NOT_ALLOCATE_OR_REBALANCE_YET",
+  "proposed_live_allocation": "none",
+  "governance_status": "blocked",
+  "governance_interpretation": "Meridian's ETF-policy decision remains separately deferred. No live allocation or rebalance is authorized.",
+  "blocking_controls": [
+    "The 10% calendar-year loss-rule definition is unresolved.",
+    "The documented downside stress test produced no qualifying portfolio."
+  ],
+  "downside_stress_result": "NO_QUALIFYING_PORTFOLIO",
+  "single_stock_overlay_input": {
+    "source_contract": "capstone/data/aapl-admission-state.json",
+    "source_field": "admission_status",
+    "current_received_value": "not_eligible_for_overlay_review",
+    "current_handling": "No AAPL single-stock overlay may be considered while Apple is not admitted.",
+    "universe_boundary": "AAPL remains outside Meridian's active SGOV/VGIT/VCIT/VTI ETF universe and has no portfolio weight."
+  },
+  "evidence_paths": [
+    "project-2-submission/docs/decision-memo.md",
+    "project-2-submission/docs/stress-test-execution-result.md",
+    "project-2-submission/docs/point-in-time-data-card.md"
+  ],
+  "date_provenance": {
+    "decision_date": "2026-10-22",
+    "price_snapshot_retrieval_date": "2026-10-22",
+    "observation_window": "October 2021 through September 2026",
+    "downside_stress_execution_timestamp": "2026-11-10 4:29:42 PM EST",
+    "limitations": [
+      "The saved snapshot does not prove that the vendor's historical values were unrevised on every prior date.",
+      "BAA10YM is quarantined from decision inputs because point-in-time availability and revision status were not established sufficiently.",
+      "Historical estimates are not forecasts."
+    ]
+  },
+  "reversal_conditions": [
+    "A written CIO definition of the 10% calendar-year loss rule.",
+    "A repeatable downside stress result that produces a qualifying portfolio without loosening constraints.",
+    "Confirmation of data provenance.",
+    "A material change in the objective, reserve requirement, or investable universe."
+  ]
+}

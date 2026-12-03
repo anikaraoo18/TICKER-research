@@ -1,0 +1,6 @@
+# Apple-to-Meridian Interface Audit
+
+| Interface | Expected contract | Current actual value | Failure consequence | Repair / qualification |
+|---|---|---|---|---|
+| Apple admission status → Meridian overlay eligibility | Apple `admitted` derives `eligible_for_overlay_review`; Apple `defer_not_admitted` derives `not_eligible_for_overlay_review`. | `defer_not_admitted` → `not_eligible_for_overlay_review`. | An AAPL single-stock overlay could be considered without a documented Apple admission decision. | No AAPL overlay may be considered while Apple is not admitted. This handoff is not an ETF-optimizer input: AAPL remains outside Meridian's active SGOV/VGIT/VCIT/VTI universe and has no portfolio weight. Meridian's separate 10% loss-rule governance gate still applies. |
+| Apple and Meridian decision dates | A documented common as-of-date convention before treating Apple evidence as a date-aligned Meridian input. | Apple has multiple source dates with no normalized effective date; Meridian's decision/snapshot date is October 22, 2026, and stress execution is recorded November 10, 2026. | The handoff could imply false point-in-time alignment. | Retain the date-alignment warning and document a common convention before using the interface for a live decision. |

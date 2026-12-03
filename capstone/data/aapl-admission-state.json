@@ -1,0 +1,35 @@
+{
+  "system_name": "Apple-to-Meridian Committee Gate",
+  "ticker": "AAPL",
+  "admission_status": "defer_not_admitted",
+  "admission_interpretation": "AAPL is not admitted as a single-stock candidate. No AAPL portfolio weight is represented because AAPL is not in Meridian's active SGOV/VGIT/VCIT/VTI ETF universe.",
+  "evidence_paths": [
+    "docs/decision-memo.md",
+    "AAPL-research/lab-12/aapl_lab12_review.md",
+    "AAPL_Lab_06_input_table.md",
+    "AAPL-research/lab-08/lab08_aapl_sources.md"
+  ],
+  "limitations": [
+    "The FCFF DCF uses a CFO-less-capex FCFF proxy rather than a fully reconciled FCFF measure.",
+    "Cash classification, the enterprise-to-equity bridge, and the diluted-share convention require further support.",
+    "Apple valuation evidence uses multiple dates and is not presented as one aligned range.",
+    "A Services downside case has not been modeled."
+  ],
+  "date_status": {
+    "normalized_effective_date": null,
+    "status": "multiple_source_dates_no_normalized_date",
+    "source_date_context": [
+      "Project 1 Edition A valuation date: September 1, 2026.",
+      "FCFF DCF and P/E market-price comparison date: September 9, 2026.",
+      "Pro-forma/FCFE market-price comparison date: September 23, 2026."
+    ],
+    "interface_risk": "Do not treat the Apple evidence as a single date-aligned input to Meridian without a documented as-of-date convention."
+  },
+  "handoff": {
+    "direction": "Apple corporate-finance evidence -> AAPL admission status -> Meridian portfolio-governance status -> integrated committee decision",
+    "receiving_component": "Meridian governance",
+    "derived_overlay_eligibility": "not_eligible_for_overlay_review",
+    "effect": "No AAPL single-stock overlay may be considered while Apple is not admitted.",
+    "meridian_scope_note": "Meridian's active universe is SGOV, VGIT, VCIT, and VTI; the AAPL admission state is a single-stock overlay eligibility input, not an optimizer input."
+  }
+}

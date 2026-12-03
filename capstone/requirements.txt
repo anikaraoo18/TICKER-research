@@ -1,0 +1,2 @@
+streamlit>=1.30,<2
+# The bounded AI client uses only Python's standard-library urllib module.
